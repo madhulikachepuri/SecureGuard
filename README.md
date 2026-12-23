@@ -1,32 +1,30 @@
-# SecureGuard
+# SecureGuard – Unauthorized Access Detection System
 
-SecureGuard is a face recognition–based security system that detects authorized and unauthorized users in real time. When an unauthorized user is detected, the system captures an image and sends an email alert.
+SecureGuard is a Python-based security application that monitors login attempts and detects unauthorized access. After three consecutive incorrect password attempts, it captures an image using the webcam and sends an email alert to the registered owner.
 
 ## Features
-
-- Face recognition
-- Unauthorized user detection
-- Real-time monitoring
-- Image capture
-- Email notifications
+- Password-based authentication with a three-attempt limit.
+- Webcam image capture after repeated failed login attempts.
+- Email notifications with captured images.
+- Voice alerts for incorrect login attempts.
+- Graphical login interface using Tkinter.
 
 ## Technologies Used
-
 - Python
 - OpenCV
-- Face Recognition
+- Tkinter
+- SMTP
+- pyttsx3
+- Pillow
 
-## Project Structure
+## How It Works
+1. The application prompts the user to enter a password.
+2. It allows up to three login attempts.
+3. Incorrect attempts trigger voice alerts.
+4. After three failed attempts, the webcam captures an image.
+5. An email alert is sent to the configured email address.
 
-```
-SecureGuard/
-├── main.py
-├── send_email.py
-├── requirements.txt
-├── files/
-```
+## Configuration
+Email credentials are not included in this repository for security reasons.
 
-
-pip install -r requirements.txt
-python main.py
-```
+To run the project, configure your own email credentials locally before execution.
